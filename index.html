@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic SEO Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyShare</title>
+    <meta name="description" content="Daily study tips and motivation for students. Learn smarter with StudyShare!" />
+    <meta name="keywords" content="study tips, student motivation, learning, productivity, StudyShare" />
+    <meta name="author" content="Akira" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="StudyShare – Daily Study Tips" />
+    <meta property="og:description" content="Get a new study tip every day and share yours!" />
+    <meta property="og:image" content="" />
+    <meta property="og:url" content="./" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="StudyShare – Daily Study Tips" />
+    <meta name="twitter:description" content="Get a new study tip every day and share yours!" />
+    <meta name="twitter:image" content="./" />
+
+    <!-- Favicons and Theme Color -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/Favicon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/Favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#3B82F6" />
+
+    <!-- Fonts and Styles -->
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&family=Fredoka:wght@500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <nav class="nav-container">
+            <div class="logo">StudyShare</div>
+            <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tips">Tips</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Welcome to StudyShare</h1>
+            <p>Quick tips. Big impact.</p>
+            <p>StudyShare gives daily motivation, memory tricks, and study strategies made by students, for students.
+            </p>
+            <p><strong>Mission:</strong> Small, consistent habits make big wins.</p>
+            <em>"Success is the sum of small efforts, repeated day in and day out." – Robert Collier</em>
+            <div class="cta-buttons">
+                <a href="#tips" class="button">🔍 View Tip</a>
+                <a href="#contact" class="button accent">✍️ Submit Tip</a>
+            </div>
+        </section>
+
+        <section id="tips">
+            <h2>Study Tip of the Day</h2>
+            <div class="tip-bubble">
+                <p id="date"></p>
+                <p id="tip">Loading...</p>
+                <button id="show-favorites" class="button accent">💖 Show Favorites</button>
+                <div id="favorites-section" style="display:none; margin-top:1rem;">
+                    <h3>Your Favorite Tips</h3>
+                    <ul id="favorites-list"></ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Send us your best study tips!</p>
+            <form action="https://formsubmit.co/student.196572@worcestershools.net" method="POST">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://yourdomain.com/thanks.html">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Tip" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
