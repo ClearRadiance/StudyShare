@@ -1,7 +1,7 @@
 :root {
     --primary: #3B82F6;
     --accent: #10B981;
-    --highlight: #FBBF24;
+    --highlight: #F59E0B;
     --bg: #F9FAFB;
     --text: #000;
 }
@@ -99,6 +99,7 @@ h2 {
     text-decoration: none;
     font-family: 'Fredoka', sans-serif;
     font-weight: bold;
+    transition: background 0.3s ease;
 }
 
 .button.accent {
@@ -131,12 +132,18 @@ form {
     max-width: 400px;
 }
 
+label {
+    font-weight: bold;
+    text-align: left;
+}
+
 input,
 textarea {
     padding: .75rem;
     border: 1px solid #ccc;
     border-radius: 6px;
     font-family: 'Inter', sans-serif;
+    font-size: 1rem;
 }
 
 button {
@@ -148,13 +155,38 @@ button {
     border-radius: 6px;
     cursor: pointer;
     font-family: 'Fredoka', sans-serif;
+    transition: background 0.3s ease;
 }
 
 button:hover {
     background: var(--highlight);
 }
 
-@media(max-width:768px) {
+.notification {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    background: var(--accent);
+    color: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 1000;
+}
+
+.notification.show {
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@media(max-width: 768px) {
     .menu-toggle {
         display: block;
     }

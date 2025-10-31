@@ -2,7 +2,6 @@
 <html lang="en">
 
 <head>
-    <!-- Basic Meta Tags -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>StudyShare – Daily Study Tips & Student Motivation</title>
@@ -13,39 +12,36 @@
     <meta name="author" content="Akira" />
     <link rel="canonical" href="https://ClearRadiance.github.io/StudyShare/" />
 
-    <!-- Open Graph Meta Tags -->
+    <!-- Open Graph -->
     <meta property="og:title" content="StudyShare – Daily Study Tips" />
     <meta property="og:description" content="Study smarter with StudyShare! Get daily tips and share your own." />
-    <meta property="og:image" content="https://ClearRadiance.github.io/StudyShare/img/og.jpg" />
+    <meta property="og:image" content="img/og.jpg" />
     <meta property="og:image:alt" content="StudyShare banner with playful student theme" />
     <meta property="og:url" content="https://ClearRadiance.github.io/StudyShare/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
 
-    <!-- Twitter Card Meta Tags -->
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="StudyShare – Daily Study Tips" />
     <meta name="twitter:description" content="Study smarter with StudyShare! Get daily tips and share your own." />
-    <meta name="twitter:image" content="https://ClearRadiance.github.io/StudyShare/img/og.jpg" />
+    <meta name="twitter:image" content="img/og.jpg" />
     <meta name="twitter:image:alt" content="StudyShare banner with playful student theme" />
 
-    <!-- Favicons and Theme Color -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/Favicon.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/Favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="Favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <meta name="theme-color" content="#3B82F6" />
 
-    <!-- Fonts and Styles -->
+    <!-- Fonts & Styles -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&family=Fredoka:wght@500&display=swap"
         rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
 </head>
-
-
 
 <body>
     <header>
@@ -76,7 +72,7 @@
 
         <section id="tips">
             <h2>Study Tip of the Day</h2>
-            <div class="tip-bubble">
+            <div class="tip-bubble" role="region" aria-live="polite">
                 <p id="date"></p>
                 <p id="tip">Loading...</p>
                 <button id="show-favorites" class="button accent">💖 Show Favorites</button>
@@ -90,18 +86,23 @@
         <section id="contact">
             <h2>Contact Us</h2>
             <p>Send us your best study tips!</p>
-            <form action="https://formsubmit.co/student.196572@worcestershools.net" method="POST">
+            <form action="https://formsubmit.co/student.196572@worcesterschools.net" method="POST">
                 <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_next" value="https://yourdomain.com/thanks.html">
-                <input type="text" name="name" placeholder="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <textarea name="message" placeholder="Your Tip" required></textarea>
+                <input type="hidden" name="_next" value="thanks.html">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Your Tip</label>
+                <textarea id="message" name="message" required></textarea>
+
                 <button type="submit">Send</button>
             </form>
         </section>
     </main>
-
-    <script src="script.js"></script>
 </body>
 
 </html>
